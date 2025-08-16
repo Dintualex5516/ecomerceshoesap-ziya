@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "386845617687",
+    "project_id": "auth-app-8f07e",
+    "storage_bucket": "auth-app-8f07e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:386845617687:android:ec6f91b9338a49b973b652",
+        "android_client_info": {
+          "package_name": "com.example.eccomerce_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCo1Ga6Dge5jEMd1MTvIwGvRoKvXkdQsZk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
